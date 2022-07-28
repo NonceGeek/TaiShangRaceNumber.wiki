@@ -6,7 +6,7 @@ Welcome to the TaiShangRaceNumber wiki!
 
 ## 精美设计稿
 
-[RaceNumber](https://www.figma.com/file/UVXs2AwxDk5qBhoHPObRDP/RaceNumber?node-id=0%3A1)
+[RaceNumber - Figma](https://www.figma.com/file/UVXs2AwxDk5qBhoHPObRDP/RaceNumber?node-id=0%3A1)
 
 ## 参考资料
 
