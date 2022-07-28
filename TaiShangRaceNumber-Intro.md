@@ -1,14 +1,16 @@
 Welcome to the TaiShangRaceNumber wiki!
 
-## 教程相关
+## 需求管理
 
-https://mp.weixin.qq.com/s/0BEnW6zDbY7fnd19RimrdQ
+[TaiShangRaceNumber Project](https://github.com/orgs/WeLightProject/projects/6)
 
-https://github.com/dajuguan/flow-codes/blob/main/README.md
+## 精美设计稿
 
+[RaceNumber](https://www.figma.com/file/UVXs2AwxDk5qBhoHPObRDP/RaceNumber?node-id=0%3A1)
 
-## Demo展示
+## 参考资料
 
-https://flow-codes-abkcjiumv-dajuguan.vercel.app/
-
-https://emerald-dapp.vercel.app
+- [Web3 Jam 参赛秘籍，Flow Cadence 技术指南请查收！](https://mp.weixin.qq.com/s/0BEnW6zDbY7fnd19RimrdQ)
+- [搞了一个flow的合约，部署到测试网和vercel了](https://emerald-dapp.vercel.app/)
+- [使用FLow实现了简单的ERC20合约教程](https://github.com/dajuguan/flow-codes)
+- [上述教程最终部署的项目](https://flow-codes-abkcjiumv-dajuguan.vercel.app/)
