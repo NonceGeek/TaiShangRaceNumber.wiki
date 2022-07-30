@@ -4,7 +4,7 @@ Welcome to the TaiShangRaceNumber wiki!
 
 [TaiShangRaceNumber Project](https://github.com/orgs/WeLightProject/projects/6)
 
-## 精美设计稿
+## 设计稿
 
 [RaceNumber - Figma](https://www.figma.com/file/UVXs2AwxDk5qBhoHPObRDP/RaceNumber?node-id=0%3A1)
 
