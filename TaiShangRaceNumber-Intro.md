@@ -14,3 +14,4 @@ Welcome to the TaiShangRaceNumber wiki!
 - [搞了一个flow的合约，部署到测试网和vercel了](https://emerald-dapp.vercel.app/)
 - [使用FLow实现了简单的ERC20合约教程](https://github.com/dajuguan/flow-codes)
 - [上述教程最终部署的项目](https://flow-codes-abkcjiumv-dajuguan.vercel.app/)
+- [flow demo](https://github.com/zhenfeng-zhu/emerald-dapp)
