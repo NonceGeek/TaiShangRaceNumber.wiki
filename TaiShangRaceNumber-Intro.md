@@ -8,6 +8,13 @@ Welcome to the TaiShangRaceNumber wiki!
 
 [RaceNumber - Figma](https://www.figma.com/file/UVXs2AwxDk5qBhoHPObRDP/RaceNumber?node-id=0%3A1)
 
+## 万纳测试链RPC信息
+
+```
+rpc url: http://124.251.110.210:6791 
+chainid: 300
+```
+
 ## 参考资料
 
 - [Flow 官方文档：Flow Client Library (FCL)](https://docs.onflow.org/fcl/)
